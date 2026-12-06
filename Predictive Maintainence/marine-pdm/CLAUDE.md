@@ -196,3 +196,9 @@ shared ←────────────── simulator
           UI
 ```
 Nothing depends on `ui`. Simulator has no UI deps. Decision depends only on `shared`.
+
+---
+
+## Physics twin upgrade, required reading
+
+Before changing the simulator, `packages/knowledge/src/seed.ts`, the degradation matrix, the RUL labels or the training recorder, read `docs/TWIN_UPGRADE_SPEC.md` in full. For upgrade work it takes precedence over the notes above, including the notes about keeping the `seed.ts` baseline mirror in sync with the physics, which the spec deliberately retires. Twin output is always "physics-based simulated data". Removal of OEM-specific content is pending the repo owner's decision.

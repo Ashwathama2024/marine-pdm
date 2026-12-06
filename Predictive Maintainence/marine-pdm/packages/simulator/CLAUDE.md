@@ -171,3 +171,9 @@ coupling until F07 trips the alarm would collapse that separation. The effect is
 
 **RateCalculator window = 15 samples (not 5)**
 With 5 samples, lube pressure noise (±0.05 bar) produces slopes ~0.9 bar/min → `scoreTrend≈100` → false WARNING. 15 samples reduces noise slope to ~0.18 bar/min → NORMAL.
+
+---
+
+## Physics twin upgrade, required reading
+
+This package is being upgraded to a mean-value engine model with faults as physical parameter changes, seeded stochastic degradation and an independent expected model. Read `../../docs/TWIN_UPGRADE_SPEC.md` before changing anything here. For upgrade work it takes precedence over the notes above. In particular, the finite-difference coupling between `degradation-matrix.ts` and the physics, and the `seed.ts` mirror, are scheduled for deliberate retirement (spec Section 9.6).
